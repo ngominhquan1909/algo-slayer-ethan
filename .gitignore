@@ -1,4 +1,6 @@
-.idea/
+target/
 out/
-.DS_Store
+*.class
+.idea/
 *.iml
+.DS_Store
